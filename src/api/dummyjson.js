@@ -9,6 +9,7 @@
 const WIKI = 'https://upload.wikimedia.org/wikipedia/commons/thumb'
 
 // The starter gallery — famous public-domain artworks.
+
 const ARTWORKS = [
   {
     id: 1,
